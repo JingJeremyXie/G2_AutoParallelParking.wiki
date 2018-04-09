@@ -10,6 +10,23 @@ Digilent Vivado IP Library: https://www.youtube.com/redirect?redir_token=FL1RimZ
 
 The project details are listed in final_report.pdf.
 
+The custom line detection IP using grayscale is in the:
+ip_repo/myCam_1.0/src/vga444.
+
+The processor software code is in the code section under:
+auto_parking_final/auto_parking.sdk/drive_capture/src/
+
+The software component includes TCP server set up, TCP handler and H-bridge control.
+
+This project uses pmod camera, pmod wifi, pmod H-bridge and pmod maxsonar
+
+The detailed documentation for Pmod IPs used are:
+
+https://reference.digilentinc.com/reference/pmod/start
+
+
+ 
+
 
 
 
